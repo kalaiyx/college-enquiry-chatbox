@@ -53,15 +53,6 @@ You: who will win the world cup
 Bot: Sorry, I don't know that. Try: courses, seats, admission, fees, hostel, placement.
 ```
 
-## Project files
-
-| File | Description |
-|---|---|
-| `kit_chatbot_final.py` | Main chatbot (rule-based + ML) |
-| `kit_chatbot_pretrained.py` | Optional version using a pre-trained model (`sentence-transformers`, needs internet for the first download) |
-| `requirements.txt` | Python libraries |
-| `KIT_Chatbot_Project_Report.pdf` | Project report |
-
 ## Data
 
 Collected manually from the college website ([home](https://kitcbe.com/) and [admission](https://kitcbe.com/online-admission) pages). Timings, fees and bus routes were not found on those pages, so the bot gives the college phone numbers. Please check details with the college before relying on them.
